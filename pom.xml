@@ -1,0 +1,51 @@
+🧩 QCM – Les Microservices
+1️⃣ Pourquoi les microservices sont-ils apparus ?
+
+✅ b) Pour améliorer la modularité, la flexibilité et la maintenabilité
+→ Permet de découper les applications en petits services indépendants.
+
+2️⃣ Dans une architecture monolithique :
+
+✅ a) Toutes les fonctionnalités sont déployées ensemble
+✅ c) Un bug dans un module peut affecter toute l’application
+→ Le monolithe est un bloc unique, difficile à mettre à jour sans tout redeployer.
+
+3️⃣ Le microservice est principalement basé sur :
+
+✅ b) Le Domain Driven Design (DDD)
+→ Chaque service correspond à un domaine métier cohérent.
+
+4️⃣ “Un microservice = une seule fonctionnalité” signifie :
+
+✅ a) Chaque service doit gérer une seule fonctionnalité métier
+→ Par exemple : un service « utilisateurs », un service « commandes », un service « paiement ».
+
+5️⃣ Le principe de “flexibilité technologique” veut dire que :
+
+✅ b) Chaque microservice peut utiliser la technologie la plus adaptée
+→ Un service en Java, un autre en Python, un autre en Node.js… selon les besoins.
+
+6️⃣ Une équipe microservice typique est :
+
+✅ c) Pluridisciplinaire et autonome
+→ Elle gère tout le cycle de vie du service : dev, test, déploiement, monitoring.
+
+7️⃣ Le déploiement ciblé permet de :
+
+✅ b) Mettre à jour un seul microservice sans toucher aux autres
+→ Chaque service étant indépendant, on évite de redéployer tout le système.
+
+8️⃣ La scalabilité horizontale consiste à :
+
+✅ a) Ajouter plus de serveurs ou d’instances du même service
+→ On “scale out” pour supporter plus de charge.
+
+9️⃣ Quel outil permet d’orchestrer les microservices dans des conteneurs ?
+
+✅ b) Docker Swarm ou Kubernetes
+→ Ils gèrent le déploiement, la scalabilité et la résilience des conteneurs.
+
+🔟 Quelle est la principale différence entre SOA et microservices ?
+
+✅ b) Les microservices évitent le bus d’intégration central (ESB)
+→ Communication légère par API REST, sans point unique de défaillance.

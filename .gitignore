@@ -1,0 +1,23 @@
+# Maven / Java
+target/
+*.class
+*.log
+*.iml
+.mvn/
+.idea/
+.vscode/
+out/
+bin/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+
+# Node / Python éventuels
+node_modules/
+__pycache__/
+
+# App config sensibles (recommandé)
+src/main/resources/application.properties
